@@ -1,0 +1,125 @@
+.flipkart { font-family: 'Segoe UI', sans-serif; background: #f1f3f6; min-height: 100vh; }
+
+.header { background: #2874f0; color: white; }
+.header-top {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.logo { font-size: 1.5rem; font-weight: 800; font-style: italic; }
+.logo span { color: #ffe500; }
+
+.search-bar { flex: 1; display: flex; max-width: 500px; }
+.search-bar input {
+  flex: 1;
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 2px 0 0 2px;
+  font-size: 0.9rem;
+}
+.search-bar button {
+  padding: 0.6rem 1rem;
+  background: white;
+  border: none;
+  border-radius: 0 2px 2px 0;
+  cursor: pointer;
+}
+
+.header-actions { display: flex; gap: 1.5rem; font-weight: 600; cursor: pointer; }
+
+.category-nav {
+  background: white;
+  display: flex;
+  gap: 1.5rem;
+  padding: 0.75rem 2rem;
+  overflow-x: auto;
+  border-bottom: 1px solid #eee;
+}
+.category-nav a { color: #333; text-decoration: none; font-size: 0.9rem; white-space: nowrap; font-weight: 500; }
+.category-nav a:hover { color: #2874f0; }
+
+.banner {
+  background: linear-gradient(90deg, #2874f0, #1a56c4);
+  margin: 1rem 2rem;
+  border-radius: 4px;
+  padding: 3rem 2rem;
+  color: white;
+  max-width: 1160px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.banner h2 { font-size: 2rem; margin-bottom: 0.5rem; }
+.banner button {
+  margin-top: 1rem;
+  padding: 0.75rem 2rem;
+  background: #ffe500;
+  color: #333;
+  border: none;
+  border-radius: 2px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.deals { max-width: 1200px; margin: 2rem auto; padding: 0 2rem; }
+.deals h2 { margin-bottom: 1rem; }
+
+.deals-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1rem;
+}
+
+.deal-card {
+  background: white;
+  border-radius: 4px;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+  transition: box-shadow 0.2s;
+}
+.deal-card:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.15); }
+.deal-img { font-size: 3rem; margin-bottom: 0.5rem; }
+.deal-card h3 { font-size: 0.9rem; margin-bottom: 0.5rem; color: #333; }
+
+.price { display: flex; align-items: center; justify-content: center; gap: 0.4rem; flex-wrap: wrap; margin-bottom: 0.75rem; }
+.current { font-weight: 700; font-size: 1rem; }
+.original { text-decoration: line-through; color: #888; font-size: 0.85rem; }
+.discount { color: #388e3c; font-size: 0.85rem; font-weight: 600; }
+
+.add-cart {
+  width: 100%;
+  padding: 0.5rem;
+  background: #ff9f00;
+  color: white;
+  border: none;
+  border-radius: 2px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  padding: 2rem;
+  background: white;
+  margin: 2rem;
+  border-radius: 4px;
+  flex-wrap: wrap;
+}
+.feature { text-align: center; }
+.feature span { font-size: 2rem; }
+.feature p { font-size: 0.85rem; color: #555; margin-top: 0.25rem; }
+
+.footer { background: #172337; color: #878787; text-align: center; padding: 1.5rem; font-size: 0.85rem; }
+
+@media (max-width: 768px) {
+  .header-top { flex-wrap: wrap; padding: 0.75rem 1rem; }
+  .search-bar { order: 3; width: 100%; max-width: 100%; }
+  .banner { margin: 1rem; padding: 2rem 1rem; }
+  .deals { padding: 0 1rem; }
+}
